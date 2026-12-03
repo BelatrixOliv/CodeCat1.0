@@ -1,0 +1,399 @@
+@font-face {
+    font-family: 'Pixelmax';
+    src: url('../../fontes-texto/Pixelmax-Regular.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'Cat Regular';
+  src: url('../../fontes-texto/Cat-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+
+@font-face {
+  font-family: 'CatsFont Regular';
+  src: url('../../fontes-texto/CatsFont-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+
+@font-face {
+  font-family: 'PixelDart';
+  src: url('../../fontes-texto/PixelDart.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CatCafe';
+  src: url('../../fontes-texto/CatCafe.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+* {
+    overflow: hidden;
+}
+
+
+
+
+body {
+    background-image: url('../../modelos/fundoteste2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding: 1vmax;
+    flex-direction: column;
+}
+
+
+
+
+main {
+    border: 3px solid #aebbbb;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 170vmin;
+    min-height: 90vmin;
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-image: url(../../imgs/fundoGato.png);
+}
+
+
+
+
+
+
+
+
+.container {
+    border: 2px dashed #aebbbb;
+    padding: 20px;
+    margin: 10px;
+    background-size: cover;
+    background-position: center;
+    width: 160vmin;
+    height: 83vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+
+
+.container .tv .box {
+    height: 22vmin;
+    width: 30.3vmin;
+    border-radius: 5px;
+    border: 5px solid#080a33;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background-color: rgb(27, 30, 34);
+
+    h1 {
+        font-size: 3vmin;
+    }
+
+    img {
+        height: 9vmin;
+        width: 7vmin;
+    }
+}
+
+
+
+
+.container .tv {
+    height: 35vmin;
+    width: 45vmin;
+    background-image: url(../../imgs/tv2.png);
+    display: flex;
+    flex-direction: column;
+    padding-left: 8.8vmin;
+    padding-top: 15vmin;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+
+.titulo {
+    margin-top: 18px;
+    width: 70vmin;
+    margin-bottom: 25px;
+
+
+
+
+}
+
+
+
+
+.perguntas {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 35%;
+    width: 60%;
+}
+
+
+
+
+
+
+
+
+.dica {
+    padding: 0;
+    margin-top: 0;
+    height: 28vmin;
+    margin-left: auto;
+    width: clamp(130px, 8vmax, 10px);
+}
+
+
+
+
+.dica p {
+    font-size: clamp(0.5rem, 1vw, 1rem);
+}
+
+
+
+
+.lampada {
+    height: 5vmin;
+    width: 5vmin;
+    margin-right: 50px;
+    cursor: pointer;
+    padding-left: 5vmin;
+    padding-top: 2.5vmin;
+}
+
+
+
+
+.perguntas label {
+    font-size: clamp(0.5rem, 1.2vmax, 20px);
+    padding: 10px;
+    border-radius: 3px;
+    margin-top: 6px;
+    font-family: 'Pixelmax', sans-serif;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    height: 14vmin;
+    width: 95vmin;
+}
+
+
+
+
+textarea {
+    width: 60vmin;
+    height: 10vmin;
+    border: solid 0px black;
+    box-shadow: 7px 0px black, -7px 0px black, 0px -5px black, 0px 5px black, 12px 7px rgb(80, 78, 78);
+    resize: none;
+}
+
+
+
+
+.box {
+    border: solid 5px #b499e0;
+    background-color: rgb(0, 0, 0);
+    margin-top: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+
+
+.box img {
+    padding: 0;
+    margin: 0;
+}
+
+
+
+
+.box img {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    height: 40%;
+}
+
+button {
+    margin-top: 0.4vmax;
+    background-color: rgb(45, 55, 114);
+    color: white;
+    font-size: 0.7vmax;
+    cursor: pointer;
+    height: clamp(5.6vmin, 5.6vmin, 5.6vmin);
+}
+
+.escondido {
+    display: none;
+}
+
+dialog {
+    background-color: rgb(120, 108, 141);
+    color: whitesmoke;
+    font-family: cursive;
+    border: 2px dashed white;
+    width: 30vmin;
+    height: 20vmin;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    font-size: 2vmin;
+    font-family: 'CatCafe', sans-serif;
+    .fechar{
+    width: 10vmin;
+    height: 3vmin;
+    background-color: rgb(139, 153, 140);
+    boorder-radius: 5px;
+    color: rgb(252, 248, 253);
+    font-family: 'CatCafe', sans-serif;
+    font-size: 1.4vmin;
+    }
+}
+dialog {
+    transition: opacity 0,7s ease, overlay 0,7s allow-discrete, transform ease;
+    opacity: 0;
+}
+
+
+dialog[open] {
+    display: flex;
+    opacity: 1;
+}
+
+
+@starting-style {
+    dialog[open] {
+        opacity: 0;
+    }
+}
+
+
+dialog::backdrop {
+    background-color: transparent;
+    backdrop-filter: blur(0px);
+    transition: background-color 0,7s ease,
+                backdrop-filter 0,7s ease,
+                display 0,7s allow-discrete,
+                overlay 0,7s allow-discrete, transform ease;
+}
+
+
+dialog[open]::backdrop {
+    background-color: rgba(0, 0, 0, 0.488);
+    backdrop-filter: blur(4px);
+}
+
+
+@starting-style {
+    dialog[open]::backdrop {
+        background-color: transparent;
+        backdrop-filter: blur(0px);
+    }
+}
+
+.texto {
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+
+.topo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    height: 16.5vmin;
+    width: 160vmin;
+    position: relative;
+}
+
+
+.voltar {
+    width: 10vmin;
+    height: 10vmin;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 0;
+
+
+    position: absolute;
+    left: 0;
+}
+
+
+.seta{
+    font-family: 'PixelDart', sans-serif;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 6vmin;
+    width: 5vmin;
+    height: 5vmin;
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+}
+
+
+.seta:hover{
+    transform: scale(1.2);
+    transition: 0.3s ease;
+    background: radial-gradient(
+        circle,
+        rgba(203, 192, 212, 0.466) 0%,
+        rgba(181, 174, 187, 0.027) 45%,
+        transparent 100%
+    );
+    cursor: pointer;
+}

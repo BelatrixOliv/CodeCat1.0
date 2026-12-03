@@ -1,0 +1,31 @@
+  .minhaDiv {
+    height: 5vmin;
+    width: 5vmin;
+    border-radius: 2px;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    h1{
+        font-size: 1.3vmax;
+        }
+    img{
+        height: 5vmin;
+        width: 4.1vmin;
+    }
+  }
+
+  .gatoleft {
+    left: 0;
+    position: absolute;
+}
+
+.ratoRight {
+  position: absolute;
+  right: 0;
+  
+}
+
+
+  /*criei esse arquivo para mexer com essas partes especificas do css sem criar conflito entre os dois css, pois essa div ela vai ter que ser diferente nos niveis.*/
