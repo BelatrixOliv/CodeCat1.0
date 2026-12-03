@@ -16,6 +16,8 @@ let vitoriasdi = Number(sessionStorage.getItem("vitoriasdi")) || 0;
 let etapaAtual = 0
 let printar
 
+console.log("atualizado")
+
 
 const perguntas = [
     'Oh não! o seu gatinho se assustou e agora está preso no teto! :O vamos ajuda-lo, digite "ok" para começar',//0
@@ -44,7 +46,7 @@ const perguntas = [
     "Estrutura que vamos usar: seuElemento.addEventListener('click', nomeDaFuncaoCriada) -> utilizaremos a nossa função e botão (digite ok)",//23
     "Vamos lá, complete com o que falta. Lembre-se -> função: mostrarAlgoNatela, botão: meuBotao",//24
     'Agora é só executar clicando no seu botão! :D',//25
-    'Parabens! você finalizou o nível! Obrigado por jogar :)'//26
+    'Parabens! você finalizou o nível! Obrigado por jogar :) digite qualquer coisa no campo de texto e clique no botão caso queira ir para a tela de início'//26
 ]
 
 localPergunta.innerText = (perguntas[0])
@@ -461,6 +463,8 @@ function gerenciarPerguntas() {
             dialog.showModal()
             dica.innerText = 'Não apague nada que estava escrito antes!'
         }
+    } else if (etapaAtual==23){
+         window.location.href="../projeto.html"
     }
 }
 
@@ -474,6 +478,8 @@ function mostrarNatela() {
         sessionStorage.setItem("vitoriasdi", vitoriasdi)
         alert(printar)
         localPergunta.innerText = (perguntas[26])
+        botao.innerText ='Voltar ao hub'
+        etapaAtual++
     } else {
         return
     }
@@ -504,7 +510,10 @@ function alertDicas() {
         dica.innerText = dicas[6]
     } else if (etapaAtual == 22) {
         dica.innerText = dicas[7]
+    } else if (etapaAtual==23){
+        dica.innerText = "Digite qualquer coisa e clique no botão abaixo caso queira ir para a tela de início"
     }
+
 }
 
 function fechar() {
