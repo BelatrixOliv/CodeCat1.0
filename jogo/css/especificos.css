@@ -1,0 +1,19 @@
+.minhaDiv {
+    height: 18vmin;
+    width: 23vmin;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-sizing: border-box;
+    h1{
+        font-size: 1.3vmax;
+        }
+    img{
+        height: 5vmin;
+        width: 4.1vmin;
+    }
+}
+
+
